@@ -1,0 +1,25 @@
+# Git and IDE
+.git
+.gitignore
+.venv
+__pycache__
+*.pyc
+.python-version
+
+# Local and test artifacts
+*.mp3
+*.srt
+*.bin
+/tmp
+/temp
+
+# Docs and tooling (not needed in image)
+docs/
+scripts/
+.cursor
+*.md
+!README.md
+
+# Build (avoid copying into context)
+Dockerfile
+.dockerignore
